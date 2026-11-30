@@ -7,6 +7,9 @@ nano pods.yaml
 kubectl apply -f  namespaces.yaml 
 kubectl apply -f pods.yaml 
 
+kubectl get pods -n dev
+kubectl get pods -n prod
+
 kubectl get pods 
 
 
