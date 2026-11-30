@@ -1,0 +1,29 @@
+mkdir P10 
+cd P10 
+
+minikube start --cpus=2 --memory=4096
+
+minikube dashboard   <-- #In another terminal
+
+nano deployment.yaml 
+nano service.yaml 
+
+kubectl apply -f deployment.yaml 
+kubectl apply -f service.yaml 
+
+kubectl get pods 
+kubectl get nodes 
+kubectl get svc 
+
+kubectl logs <pod-name>            #For ex ---> nginx-deployment-585c5579f6-d9frg 
+kubectl describe pod <pod-name>    #For exm -->nginx-deployment-585c5579f6-d9frg 
+
+minikube service nginx-service #Open Wlc to Nginx in browser 
+
+kubectl delete pods --all 
+kubectl delete svc --all 
+kubectl delete deployment --all 
+
+kubectl get pods 
+
+
